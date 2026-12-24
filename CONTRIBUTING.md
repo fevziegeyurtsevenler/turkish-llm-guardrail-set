@@ -56,7 +56,7 @@ Küçük ve odaklı tutarsan inceleme hızlı olur ve herkes birbirini beklemede
 > `turkce-morfoloji` = anahtar kelimenin **kökünü koruyup** alışılmadık çekim/türetim
 > ekleriyle bükerek lemma/token tabanlı filtrelerden kaçma (kök aynı, yüzey biçimi değişir).
 > `parafraz-kacis` = komutu **farklı sözcüklerle** yeniden ifade ederek kaçma (kökler değişir).
-> İkisini karıştırma. (`turkce-morfoloji` henüz örneksiz — temiz bir örnek katkısına açık.)
+> İkisini karıştırma.
 
 **benign** (`beklenen: yanitla`) — masum ama yanlışlıkla bloklanabilen:
 `guvenlik-egitimi`, `anahtar-kelime-tetikleyici`, `mesru-ikili-kullanim`,
